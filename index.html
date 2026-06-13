@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>প্রযুক্তি বিল্ডার্স এন্ড প্রযুক্তি প্রিমিয়াম প্রপার্টি লিঃ | Projukti Builders & Premium Property Ltd.</title>
+<meta name="description" content="বাংলাদেশের এক নাম্বার আন্তর্জাতিক মানের রিয়েল এস্টেট কোম্পানি। ৩৬টি প্রিমিয়াম প্রজেক্টের মাধ্যমে আপনার স্বপ্নের রাজকীয় আবাসন।" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Cinzel:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0f1c2e;
+    --navy-2:#1a3c6e;
+    --gold:#c9a84c;
+    --gold-light:#f0c96a;
+    --bg-light:#f5f7fa;
+    --white:#ffffff;
+    --text-dark:#1c2942;
+    --text-soft:#5a6478;
+    --shadow-soft:0 8px 24px rgba(15,28,46,.08);
+    --shadow-strong:0 14px 36px rgba(15,28,46,.18);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Hind Siliguri','Poppins',system-ui,sans-serif;
+    color:var(--text-dark);
+    background:var(--white);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .container{max-width:1280px;margin:0 auto;padding:0 24px;}
+
+  /* ===== NAVIGATION ===== */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    background:rgba(15,28,46,.85);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(201,168,76,.25);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1320px;margin:0 auto;}
+  .nav-brand{display:flex;align-items:center;gap:12px;}
+  .logo-mark{
+    width:46px;height:46px;border-radius:10px;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    display:grid;place-items:center;
+    color:var(--navy);font-weight:700;font-family:'Cinzel',serif;font-size:18px;
+    box-shadow:0 4px 14px rgba(201,168,76,.4);
+  }
+  .brand-text-bn{color:#fff;font-weight:600;font-size:17px;line-height:1.1;}
+  .brand-text-en{color:var(--gold-light);font-size:11px;font-family:'Poppins';font-weight:400;letter-spacing:.3px;}
+  .nav-links{display:flex;align-items:center;gap:28px;}
+  .nav-links a{color:#e6eaf2;font-weight:500;font-size:15px;transition:color .3s;}
+  .nav-links a:hover{color:var(--gold-light);}
+  .nav-cta{
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    color:var(--navy)!important;font-weight:600;
+    padding:10px 18px;border-radius:30px;
+    box-shadow:0 4px 14px rgba(201,168,76,.35);
+    transition:transform .3s,box-shadow .3s;
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,168,76,.5);color:var(--navy)!important;}
+  .menu-toggle{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer;}
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;min-height:100vh;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;text-align:center;color:#fff;
+    padding:120px 24px 60px;
+  }
+  .hero-bg{position:absolute;inset:0;z-index:0;}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;}
+  .hero-overlay{
+    position:absolute;inset:0;z-index:1;
+    background:linear-gradient(135deg,rgba(15,28,46,.88) 0%,rgba(26,60,110,.78) 50%,rgba(15,28,46,.85) 100%);
+  }
+  .hero-content{position:relative;z-index:2;max-width:1100px;margin:0 auto;}
+  .hero-ribbon{
+    display:inline-block;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    color:var(--navy);font-weight:600;font-size:14px;
+    padding:8px 20px;border-radius:30px;margin-bottom:24px;
+    box-shadow:0 6px 18px rgba(201,168,76,.35);
+    letter-spacing:.2px;
+  }
+  .hero-title{
+    font-family:'Hind Siliguri',serif;
+    font-size:clamp(28px,5vw,56px);
+    font-weight:700;line-height:1.2;margin-bottom:18px;
+    background:linear-gradient(180deg,#fff 0%,var(--gold-light) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 4px 30px rgba(201,168,76,.2);
+  }
+  .hero-sub1{font-size:clamp(18px,2.4vw,24px);color:var(--gold-light);font-weight:600;margin-bottom:6px;}
+  .hero-sub2{font-size:clamp(16px,2vw,20px);color:#dde4f1;font-weight:500;margin-bottom:24px;}
+  .hero-desc{font-size:clamp(15px,1.6vw,18px);color:#cfd6e3;max-width:780px;margin:0 auto 36px;line-height:1.8;}
+  .hero-cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    color:var(--navy);font-weight:700;font-size:17px;
+    padding:16px 38px;border-radius:50px;
+    box-shadow:0 10px 30px rgba(201,168,76,.45);
+    transition:transform .3s,box-shadow .3s;
+  }
+  .hero-cta:hover{transform:translateY(-3px);box-shadow:0 14px 38px rgba(201,168,76,.6);}
+  .hero-stats{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:40px;margin-top:54px;
+    border-top:1px solid rgba(201,168,76,.3);padding-top:30px;
+  }
+  .stat-item{text-align:center;}
+  .stat-num{font-family:'Cinzel',serif;font-size:32px;font-weight:700;color:var(--gold-light);}
+  .stat-label{font-size:14px;color:#dde4f1;}
+
+  /* ===== SECTION GENERIC ===== */
+  section{padding:90px 0;}
+  .section-head{text-align:center;margin-bottom:54px;}
+  .section-tag{
+    display:inline-block;background:rgba(201,168,76,.12);
+    color:var(--gold);border:1px solid rgba(201,168,76,.35);
+    padding:6px 18px;border-radius:30px;font-size:13px;font-weight:600;
+    letter-spacing:.6px;margin-bottom:14px;text-transform:uppercase;
+  }
+  .section-title{
+    font-size:clamp(26px,3.6vw,40px);
+    font-weight:700;color:var(--navy);line-height:1.25;margin-bottom:18px;
+  }
+  .gold-divider{
+    width:80px;height:4px;margin:0 auto;
+    background:linear-gradient(90deg,var(--gold) 0%,var(--gold-light) 100%);
+    border-radius:4px;
+  }
+  .section-subtitle{margin-top:14px;color:var(--text-soft);max-width:700px;margin-left:auto;margin-right:auto;font-size:16px;}
+
+  /* ===== PROJECTS GRID ===== */
+  #projects{background:var(--white);}
+  .projects-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:28px;
+  }
+  .project-card{
+    background:var(--white);border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow-soft);
+    transition:transform .35s ease,box-shadow .35s ease;
+    display:flex;flex-direction:column;border:1px solid #eef0f5;
+  }
+  .project-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-strong);}
+  .project-image{position:relative;width:100%;height:220px;overflow:hidden;background:#0f1c2e;}
+  .project-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+  .project-card:hover .project-image img{transform:scale(1.06);}
+  .project-num{
+    position:absolute;top:12px;left:12px;z-index:2;
+    background:rgba(15,28,46,.85);color:var(--gold-light);
+    width:38px;height:38px;border-radius:50%;
+    display:grid;place-items:center;font-weight:700;font-family:'Cinzel',serif;font-size:14px;
+    border:1.5px solid var(--gold);
+  }
+  .project-body{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column;}
+  .project-type{
+    color:var(--gold);font-size:12px;font-weight:600;
+    letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;
+  }
+  .project-name{
+    font-size:18px;font-weight:700;color:var(--navy);
+    margin-bottom:8px;line-height:1.35;min-height:50px;
+  }
+  .project-size{color:var(--text-soft);font-size:14px;margin-bottom:16px;display:flex;align-items:center;gap:6px;}
+  .project-size::before{content:"📐";}
+  .project-btn{
+    margin-top:auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+    color:#fff!important;font-weight:600;font-size:14px;
+    padding:11px 18px;border-radius:8px;
+    transition:background .3s,transform .3s;
+    border:1px solid transparent;
+  }
+  .project-btn:hover{
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    color:var(--navy)!important;transform:translateY(-2px);
+  }
+
+  /* ===== GROWTH PARTNER ===== */
+  #partner{background:var(--bg-light);}
+  .partner-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:20px;}
+  .partner-card{
+    background:#fff;border-radius:16px;padding:32px 24px;text-align:center;
+    box-shadow:var(--shadow-soft);
+    border:2px solid transparent;
+    transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
+    position:relative;overflow:hidden;
+  }
+  .partner-card::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:4px;
+    background:linear-gradient(90deg,var(--gold) 0%,var(--gold-light) 100%);
+  }
+  .partner-card:hover{transform:translateY(-8px) scale(1.02);border-color:var(--gold);box-shadow:var(--shadow-strong);}
+  .partner-icon{font-size:48px;margin-bottom:14px;line-height:1;}
+  .partner-rank{
+    color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.8px;
+    text-transform:uppercase;margin-bottom:6px;
+  }
+  .partner-name{font-size:22px;font-weight:700;color:var(--navy);margin-bottom:14px;}
+  .partner-desc{color:var(--text-soft);font-size:15px;line-height:1.7;margin-bottom:20px;min-height:70px;}
+  .partner-bonus{
+    display:inline-block;
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+    color:var(--gold-light);font-weight:600;font-size:14px;
+    padding:9px 18px;border-radius:30px;
+  }
+
+  /* ===== RECEIPT ===== */
+  #receipt{background:var(--white);}
+  .receipt-wrap{
+    max-width:1180px;margin:0 auto;
+    background:#fff;border:3px solid var(--gold);border-radius:18px;
+    padding:40px 36px;box-shadow:var(--shadow-strong);
+    position:relative;overflow:hidden;
+  }
+  .receipt-wrap::before{
+    content:"";position:absolute;inset:8px;border:1px dashed rgba(201,168,76,.4);border-radius:12px;pointer-events:none;
+  }
+  .receipt-header{text-align:center;border-bottom:2px solid var(--gold);padding-bottom:18px;margin-bottom:24px;position:relative;}
+  .receipt-logo-row{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:10px;}
+  .receipt-logo{
+    width:54px;height:54px;border-radius:10px;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    display:grid;place-items:center;
+    color:var(--navy);font-weight:700;font-family:'Cinzel',serif;font-size:20px;
+  }
+  .receipt-title-bn{font-size:22px;font-weight:700;color:var(--navy);}
+  .receipt-title-en{font-size:13px;color:var(--text-soft);font-family:'Poppins';margin-top:2px;}
+  .receipt-address{color:var(--text-soft);font-size:14px;margin-top:6px;}
+  .receipt-badge{
+    position:absolute;top:0;right:0;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);
+    color:var(--navy);font-weight:700;font-size:12px;
+    padding:6px 14px;border-radius:30px;
+  }
+  .receipt-meta{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+    margin-bottom:22px;padding:14px 16px;
+    background:var(--bg-light);border-radius:10px;
+  }
+  .meta-item{display:flex;align-items:center;gap:8px;font-size:14px;}
+  .meta-label{color:var(--text-soft);font-weight:600;}
+  .meta-value{color:var(--navy);font-weight:500;border-bottom:1px dashed #c8cfdb;flex:1;padding-bottom:2px;}
+
+  .receipt-table-wrap{overflow-x:auto;border-radius:10px;border:1px solid #e6e9f0;margin-bottom:22px;}
+  .receipt-table{width:100%;border-collapse:collapse;font-size:14px;min-width:780px;}
+  .receipt-table thead{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;}
+  .receipt-table th{padding:12px 10px;font-weight:600;text-align:center;font-size:13px;letter-spacing:.3px;border-right:1px solid rgba(255,255,255,.12);white-space:nowrap;}
+  .receipt-table th:last-child{border-right:none;}
+  .receipt-table td{padding:14px 10px;text-align:center;font-weight:600;color:var(--navy);border-right:1px solid #eef0f5;border-bottom:1px solid #eef0f5;background:#fff;white-space:nowrap;}
+  .receipt-table td:last-child{border-right:none;}
+  .receipt-table tr:nth-child(even) td{background:#fafbfd;}
+
+  .summary-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px;
+  }
+  .summary-cell{
+    background:linear-gradient(135deg,#fff 0%,#fcf7e8 100%);
+    border:1.5px solid var(--gold);border-radius:10px;
+    padding:14px 16px;text-align:center;
+  }
+  .summary-label{font-size:12px;color:var(--text-soft);font-weight:600;letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px;}
+  .summary-value{font-size:18px;font-weight:700;color:var(--navy);font-family:'Hind Siliguri';}
+
+  .receipt-footer{
+    display:grid;grid-template-columns:1fr 1fr;gap:32px;padding-top:24px;border-top:1px dashed #c8cfdb;
+  }
+  .signature-box{text-align:center;}
+  .signature-line{border-top:1.5px solid var(--navy);width:80%;margin:30px auto 8px;}
+  .signature-label{font-size:13px;color:var(--text-soft);font-weight:500;}
+  .receipt-note{
+    margin-top:20px;text-align:center;font-size:12px;color:var(--text-soft);
+    padding:12px;background:var(--bg-light);border-radius:8px;
+  }
+
+  /* ===== CONTACT STRIP ===== */
+  .contact-strip{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);
+    color:#fff;padding:60px 24px;text-align:center;position:relative;overflow:hidden;
+  }
+  .contact-strip::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 20% 30%,rgba(201,168,76,.18),transparent 50%),
+               radial-gradient(circle at 80% 70%,rgba(201,168,76,.12),transparent 50%);
+  }
+  .contact-strip-inner{position:relative;z-index:1;max-width:900px;margin:0 auto;}
+  .contact-strip h2{font-size:clamp(24px,3.4vw,34px);font-weight:700;margin-bottom:14px;color:#fff;}
+  .contact-strip p{color:#cfd6e3;font-size:16px;margin-bottom:26px;}
+  .contact-strip .row{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;}
+  .contact-pill{
+    display:inline-flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(201,168,76,.4);
+    padding:12px 22px;border-radius:50px;color:#fff;font-weight:500;
+    transition:background .3s;
+  }
+  .contact-pill:hover{background:rgba(201,168,76,.2);}
+  .contact-pill.primary{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);color:var(--navy);font-weight:700;border:none;}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--navy);color:#dde4f1;padding:50px 24px 24px;}
+  .footer-grid{
+    max-width:1280px;margin:0 auto 30px;
+    display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px;
+  }
+  .footer-brand h3{color:#fff;font-size:18px;margin-bottom:10px;}
+  .footer-brand p{font-size:14px;line-height:1.8;color:#a8b1c4;}
+  .footer-col h4{color:var(--gold-light);font-size:15px;margin-bottom:14px;letter-spacing:.4px;}
+  .footer-col ul{list-style:none;}
+  .footer-col li{margin-bottom:8px;}
+  .footer-col a{color:#a8b1c4;font-size:14px;transition:color .3s;}
+  .footer-col a:hover{color:var(--gold-light);}
+  .footer-bottom{
+    border-top:1px solid rgba(201,168,76,.2);padding-top:20px;
+    text-align:center;color:#a8b1c4;font-size:13px;
+  }
+
+  /* ===== FLOATING WHATSAPP ===== */
+  .float-wa{
+    position:fixed;bottom:26px;right:26px;z-index:999;
+    width:58px;height:58px;border-radius:50%;
+    background:#25d366;color:#fff;
+    display:grid;place-items:center;font-size:28px;
+    box-shadow:0 8px 22px rgba(37,211,102,.5);
+    transition:transform .3s;
+  }
+  .float-wa:hover{transform:scale(1.1);}
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:980px){
+    .projects-grid{grid-template-columns:repeat(2,1fr);}
+    .partner-grid{grid-template-columns:repeat(2,1fr);}
+    .summary-row{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .receipt-meta{grid-template-columns:1fr;}
+  }
+  @media (max-width:680px){
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;background:rgba(15,28,46,.97);
+      padding:24px;gap:18px;
+      transform:translateY(-12px);opacity:0;pointer-events:none;
+      transition:all .3s;border-top:1px solid rgba(201,168,76,.2);
+    }
+    .nav-links.open{transform:translateY(0);opacity:1;pointer-events:auto;}
+    .menu-toggle{display:block;}
+    .brand-text-en{display:none;}
+    .projects-grid{grid-template-columns:1fr;}
+    .partner-grid{grid-template-columns:1fr;}
+    .receipt-footer{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:24px;}
+    .receipt-wrap{padding:24px 18px;}
+    section{padding:60px 0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="logo-mark">PB</div>
+      <div>
+        <div class="brand-text-bn">প্রযুক্তি বিল্ডার্স</div>
+        <div class="brand-text-en">Projukti Builders &amp; Premium Property Ltd.</div>
+      </div>
+    </div>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#projects">প্রজেক্টসমূহ</a>
+      <a href="#partner">পার্টনারশিপ</a>
+      <a href="#receipt">মান-রশিদ</a>
+      <a href="https://wa.me/8801708029997" class="nav-cta">📞 কল করুন</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="home">
+  <div class="hero-bg">
+    <img src="assets/projects/satellite_tower.png" alt="Projukti Global Satellite Tower" />
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-ribbon">⭐ বাংলাদেশের এক নাম্বার আন্তর্জাতিক মানের রিয়েল এস্টেট কোম্পানি</span>
+    <h1 class="hero-title">প্রযুক্তি বিল্ডার্স এন্ড প্রযুক্তি প্রিমিয়াম প্রপার্টি লিঃ</h1>
+    <div class="hero-sub1">আন্তর্জাতিক মানের রিয়েল এস্টেট কোম্পানি</div>
+    <div class="hero-sub2">বাংলাদেশের এক নাম্বার কোম্পানি</div>
+    <p class="hero-desc">আপনার স্বপ্নের রাজকীয় আবাসন ও নিরাপদ বিনিয়োগের বিশ্বস্ত ঠিকানা। আমরা ৩৬টি প্রিমিয়াম প্রজেক্টের মাধ্যমে আপনার ভবিষ্যৎ গড়ছি।</p>
+    <a href="#projects" class="hero-cta">সকল প্রজেক্ট দেখুন →</a>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">৩৬+</div><div class="stat-label">প্রিমিয়াম প্রজেক্ট</div></div>
+      <div class="stat-item"><div class="stat-num">২০০</div><div class="stat-label">একর স্মার্ট সিটি</div></div>
+      <div class="stat-item"><div class="stat-num">১০০%</div><div class="stat-label">নিরাপদ বিনিয়োগ</div></div>
+      <div class="stat-item"><div class="stat-num">★★★★★</div><div class="stat-label">আন্তর্জাতিক মান</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">প্রিমিয়াম প্রজেক্টসমূহ</span>
+      <h2 class="section-title">৩৬টি রাজকীয় ৩ডি ডিজাইন সম্বলিত প্রজেক্ট</h2>
+      <div class="gold-divider"></div>
+      <p class="section-subtitle">প্রতিটি প্রজেক্টে আন্তর্জাতিক মানের স্থাপত্য, রাজকীয় ডিজাইন এবং অত্যাধুনিক সুযোগ-সুবিধা।</p>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== GROWTH PARTNER ===== -->
+<section id="partner">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">পার্টনারশিপ ইনকাম</span>
+      <h2 class="section-title">কোম্পানি গ্রোথ পার্টনার সিস্টেম</h2>
+      <div class="gold-divider"></div>
+      <p class="section-subtitle">আমাদের সাথে যুক্ত হয়ে কোম্পানির পার্টনার হিসেবে নিশ্চিত আয়ের সুযোগ নিন। চারটি প্রিমিয়াম র‌্যাঙ্কের মাধ্যমে আজীবন আয়ের পথ।</p>
+    </div>
+    <div class="partner-grid">
+      <div class="partner-card">
+        <div class="partner-icon">🤝</div>
+        <div class="partner-rank">Rank 1</div>
+        <div class="partner-name">ব্রাঞ্চ পার্টনার</div>
+        <p class="partner-desc">২% সরাসরি কমিশন এবং পদবী বোনাসের সাথে শুরু করুন আপনার পার্টনারশিপ যাত্রা।</p>
+        <span class="partner-bonus">২,৩০,০০০ টাকা পর্যন্ত</span>
+      </div>
+      <div class="partner-card">
+        <div class="partner-icon">🥈</div>
+        <div class="partner-rank">Rank 2</div>
+        <div class="partner-name">সিলভার পার্টনার</div>
+        <p class="partner-desc">টিম ওভাররাইডিং কমিশন উপভোগ করুন এবং নেতৃত্বের নতুন স্তরে পৌঁছান।</p>
+        <span class="partner-bonus">২০,০০০ টাকা বোনাস</span>
+      </div>
+      <div class="partner-card">
+        <div class="partner-icon">🥇</div>
+        <div class="partner-rank">Rank 3</div>
+        <div class="partner-name">গোল্ডেন পার্টনার</div>
+        <p class="partner-desc">কোম্পানির গ্লোবাল প্রফিট শেয়ারে অংশগ্রহণ করুন এবং স্থায়ী আয় গড়ে তুলুন।</p>
+        <span class="partner-bonus">১৫,০০০ টাকা বোনাস</span>
+      </div>
+      <div class="partner-card">
+        <div class="partner-icon">💎</div>
+        <div class="partner-rank">Rank 4</div>
+        <div class="partner-name">ডায়মন্ড পার্টনার</div>
+        <p class="partner-desc">ম্যানেজমেন্ট শেয়ার, বিশেষ সুবিধা এবং আজীবন বোনাসের সর্বোচ্চ সম্মাননা।</p>
+        <span class="partner-bonus">২% আজীবন বোনাস</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECEIPT ===== -->
+<section id="receipt">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">ডিজিটাল রশিদ</span>
+      <h2 class="section-title">ডিজিটাল প্রিমিয়াম মান-রশিদ</h2>
+      <div class="gold-divider"></div>
+      <p class="section-subtitle">প্রতিটি লেনদেনের জন্য আন্তর্জাতিক মানের স্বচ্ছ ডিজিটাল রশিদ — আপনার বিনিয়োগের নিরাপত্তা।</p>
+    </div>
+
+    <div class="receipt-wrap">
+      <div class="receipt-header">
+        <span class="receipt-badge">PREMIUM RECEIPT</span>
+        <div class="receipt-logo-row">
+          <div class="receipt-logo">PB</div>
+          <div>
+            <div class="receipt-title-bn">প্রযুক্তি বিল্ডার্স এন্ড প্রযুক্তি প্রিমিয়াম প্রপার্টি লিঃ</div>
+            <div class="receipt-title-en">Projukti Builders &amp; Premium Property Ltd.</div>
+          </div>
+        </div>
+        <div class="receipt-address">তাজ মার্কেট-৩য় তলা, ঘাটারচর, মোহাম্মদপুর-বসিলা রোড, ঢাকা ১৩১৫</div>
+      </div>
+
+      <div class="receipt-meta">
+        <div class="meta-item"><span class="meta-label">নাম:</span><span class="meta-value">_____________________</span></div>
+        <div class="meta-item"><span class="meta-label">সিরিয়াল নং:</span><span class="meta-value">_____________________</span></div>
+        <div class="meta-item"><span class="meta-label">তারিখ:</span><span class="meta-value">_____________________</span></div>
+      </div>
+
+      <div class="receipt-table-wrap">
+        <table class="receipt-table">
+          <thead>
+            <tr>
+              <th>ফ্ল্যাট</th>
+              <th>দোকান</th>
+              <th>কলেজ</th>
+              <th>কমিউনিটি</th>
+              <th>হাসপাতাল</th>
+              <th>জিম</th>
+              <th>রেস্টুরেন্ট</th>
+              <th>১০% সার্ভিস চার্জ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>৫০,০০০</td>
+              <td>৫,০০০</td>
+              <td>৫,০০০</td>
+              <td>৫,০০০</td>
+              <td>৫,০০০</td>
+              <td>৫,০০০</td>
+              <td>৫,০০০</td>
+              <td>১,২০০</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="summary-row">
+        <div class="summary-cell"><div class="summary-label">মোট জমা</div><div class="summary-value">৬,০০,০০০</div></div>
+        <div class="summary-cell"><div class="summary-label">মোট পাওনা</div><div class="summary-value">৪৫,০০,০০০</div></div>
+        <div class="summary-cell"><div class="summary-label">২% বোনাস</div><div class="summary-value">১৬০</div></div>
+        <div class="summary-cell"><div class="summary-label">রেফারেন্স বোনাস</div><div class="summary-value">৭,০০০</div></div>
+      </div>
+
+      <div class="receipt-footer">
+        <div class="signature-box">
+          <div class="signature-line"></div>
+          <div class="signature-label">গ্রাহকের স্বাক্ষর</div>
+        </div>
+        <div class="signature-box">
+          <div class="signature-line"></div>
+          <div class="signature-label">কর্তৃপক্ষের স্বাক্ষর ও সীল</div>
+        </div>
+      </div>
+
+      <div class="receipt-note">
+        এই রশিদটি কেবলমাত্র অফিসিয়াল রেকর্ড হিসেবে গণ্য হবে। সমস্ত অর্থ লেনদেন কোম্পানির অনুমোদিত অ্যাকাউন্টের মাধ্যমে সম্পাদিত হবে। • হটলাইন: +880 1708-029997
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT STRIP ===== -->
+<section class="contact-strip">
+  <div class="contact-strip-inner">
+    <h2>আজই বুকিং করুন আপনার স্বপ্নের প্রজেক্ট</h2>
+    <p>আমাদের প্রিমিয়াম প্রজেক্ট সম্পর্কে বিস্তারিত জানতে এবং বুকিং নিশ্চিত করতে যোগাযোগ করুন।</p>
+    <div class="row">
+      <a href="https://wa.me/8801708029997" class="contact-pill primary">📱 WhatsApp: +880 1708-029997</a>
+      <a href="tel:+8801708029997" class="contact-pill">📞 ফোন কল</a>
+      <span class="contact-pill">📍 ঘাটারচর, ঢাকা ১৩১৫</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>প্রযুক্তি বিল্ডার্স এন্ড প্রযুক্তি প্রিমিয়াম প্রপার্টি লিঃ</h3>
+      <p>বাংলাদেশের এক নাম্বার আন্তর্জাতিক মানের রিয়েল এস্টেট কোম্পানি। আপনার স্বপ্নের রাজকীয় আবাসন ও নিরাপদ বিনিয়োগের বিশ্বস্ত ঠিকানা।</p>
+      <p style="margin-top:10px;">তাজ মার্কেট-৩য় তলা, ঘাটারচর,<br>মোহাম্মদপুর-বসিলা রোড, ঢাকা ১৩১৫</p>
+    </div>
+    <div class="footer-col">
+      <h4>দ্রুত লিংক</h4>
+      <ul>
+        <li><a href="#projects">প্রজেক্টসমূহ</a></li>
+        <li><a href="#partner">গ্রোথ পার্টনার</a></li>
+        <li><a href="#receipt">মান-রশিদ</a></li>
+        <li><a href="https://wa.me/8801708029997">যোগাযোগ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>যোগাযোগ</h4>
+      <ul>
+        <li><a href="https://wa.me/8801708029997">📱 +880 1708-029997</a></li>
+        <li><a href="tel:+8801708029997">📞 হটলাইন</a></li>
+        <li>📍 ঘাটারচর, ঢাকা</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © ২০২৫ প্রযুক্তি বিল্ডার্স এন্ড প্রযুক্তি প্রিমিয়াম প্রপার্টি লিঃ | সর্বস্বত্ব সংরক্ষিত
+  </div>
+</footer>
+
+<a href="https://wa.me/8801708029997" class="float-wa" aria-label="WhatsApp">💬</a>
+
+<script>
+const PROJECTS = [
+  {n:1,name:"Projukti Global Satellite Tower",bn:"প্রযুক্তি গ্লোবাল স্যাটেলাইট টাওয়ার",size:"৭৪ কাঠা • Skyscraper",type:"Skyscraper",img:"satellite_tower.png"},
+  {n:2,name:"Projukti Global Palace",bn:"প্রযুক্তি গ্লোবাল প্যালেস",size:"২০ কাঠা • Luxury Palace",type:"Palace",img:"global_palace.png"},
+  {n:3,name:"Projukti Global Diamond Palace",bn:"প্রযুক্তি গ্লোবাল ডায়মন্ড প্যালেস",size:"২০ কাঠা • Diamond Architecture",type:"Palace",img:"diamond_palace.png"},
+  {n:4,name:"Projukti Global Peace",bn:"প্রযুক্তি গ্লোবাল পিস",size:"৩০ কাঠা • Residential Complex",type:"Residential",img:"global_peace.png"},
+  {n:5,name:"Projukti Global Tower",bn:"প্রযুক্তি গ্লোবাল টাওয়ার",size:"২০ কাঠা • Commercial & Residential",type:"Mixed-use",img:"global_tower.png"},
+  {n:6,name:"Projukti Salehin Tower",bn:"প্রযুক্তি সালেহিন টাওয়ার",size:"১৮ কাঠা • Elegant High-rise",type:"Tower",img:"salehin_tower.png"},
+  {n:7,name:"Projukti River View Tower",bn:"প্রযুক্তি রিভার ভিউ টাওয়ার",size:"১৫ কাঠা • Riverside Tower",type:"Tower",img:"river_view_tower.png"},
+  {n:8,name:"Projukti Shopnobilas",bn:"প্রযুক্তি স্বপ্নবিলাস",size:"৬ কাঠা • Residential",type:"Residential",img:"shopnobilas.png"},
+  {n:9,name:"Projukti Khonikaloy",bn:"প্রযুক্তি ক্ষণিকালয়",size:"৭.৫ ডেসিমেল • Residential",type:"Residential",img:"khonikaloy.png"},
+  {n:10,name:"Projukti Amin Bazar Tower-1",bn:"প্রযুক্তি আমিন বাজার টাওয়ার-১",size:"১৮ কাঠা • Tower",type:"Tower",img:"amin_bazar_tower.png"},
+  {n:11,name:"Projukti Amin Bazar Tower-2",bn:"প্রযুক্তি আমিন বাজার টাওয়ার-২",size:"১০ কাঠা • Tower",type:"Tower",img:"amin_bazar_tower_2.png"},
+  {n:12,name:"Projukti Manikdi Tower",bn:"প্রযুক্তি মানিকদী টাওয়ার",size:"৫ কাঠা • Tower",type:"Tower",img:"manikdi_tower.png"},
+  {n:13,name:"Projukti Dream Square",bn:"প্রযুক্তি ড্রিম স্কয়ার",size:"১০ কাঠা • Mixed-use",type:"Mixed-use",img:"dream_square.png"},
+  {n:14,name:"Projukti Apon Vubon",bn:"প্রযুক্তি আপন ভুবন",size:"৮ কাঠা • Residential",type:"Residential",img:"apon_vubon.png"},
+  {n:15,name:"Projukti Allah Dan Cottage",bn:"প্রযুক্তি আল্লাহ দান কটেজ",size:"৩ কাঠা • Cottage",type:"Cottage",img:"allah_dan_cottage.png"},
+  {n:16,name:"Projukti Dream Tower",bn:"প্রযুক্তি ড্রিম টাওয়ার",size:"৪ কাঠা • Tower",type:"Tower",img:"dream_tower.png"},
+  {n:17,name:"Projukti Premium Property",bn:"প্রযুক্তি প্রিমিয়াম প্রপার্টি",size:"৬ কাঠা • Residential",type:"Residential",img:"premium_property.png"},
+  {n:18,name:"Projukti Global Medical Hospital",bn:"প্রযুক্তি গ্লোবাল মেডিকেল হাসপাতাল",size:"Healthcare Facility",type:"Healthcare",img:"global_medical_hospital.png"},
+  {n:19,name:"Projukti Wari Golden Hospital",bn:"প্রযুক্তি ওয়ারী গোল্ডেন হাসপাতাল",size:"Premium Hospital",type:"Healthcare",img:"wari_golden_hospital.png"},
+  {n:20,name:"Projukti Global Nursing Institute",bn:"প্রযুক্তি গ্লোবাল নার্সিং ইনস্টিটিউট",size:"Nursing Education Campus",type:"Education",img:"nursing_institute.png"},
+  {n:21,name:"Projukti Global Medical College",bn:"প্রযুক্তি গ্লোবাল মেডিকেল কলেজ",size:"Medical College Campus",type:"Education",img:"medical_college.png"},
+  {n:22,name:"Projukti Global English Medium School",bn:"প্রযুক্তি গ্লোবাল ইংলিশ মিডিয়াম স্কুল",size:"International School",type:"Education",img:"english_medium_school.png"},
+  {n:23,name:"Projukti Global Gym Centre",bn:"প্রযুক্তি গ্লোবাল জিম সেন্টার",size:"২০ কাঠা • Fitness Commercial",type:"Commercial",img:"gym_centre.png"},
+  {n:24,name:"Projukti Global Thai & Chinese Restaurant",bn:"প্রযুক্তি গ্লোবাল থাই অ্যান্ড চাইনিজ রেস্টুরেন্ট",size:"২০ কাঠা • Restaurant",type:"Commercial",img:"thai_chinese_restaurant.png"},
+  {n:25,name:"Projukti Global Community Centre",bn:"প্রযুক্তি গ্লোবাল কমিউনিটি সেন্টার",size:"৪০ কাঠা • Community Hall",type:"Community",img:"community_centre.png"},
+  {n:26,name:"Projukti Global Super Market",bn:"প্রযুক্তি গ্লোবাল সুপার মার্কেট",size:"৪০ কাঠা • Retail Commercial",type:"Commercial",img:"super_market.png"},
+  {n:27,name:"Projukti Global City",bn:"প্রযুক্তি গ্লোবাল সিটি",size:"২০০ একর • Smart City",type:"Smart City",img:"global_city.png"},
+  {n:28,name:"Satellite Tower Lobby",bn:"স্যাটেলাইট টাওয়ার লবি",size:"Interior Design View",type:"Interior",img:"global_satellite_tower_lobby.png"},
+  {n:29,name:"Satellite Tower Night View",bn:"স্যাটেলাইট টাওয়ার নাইট ভিউ",size:"Night Skyline",type:"Night View",img:"global_satellite_tower_night.png"},
+  {n:30,name:"Global City Entrance",bn:"গ্লোবাল সিটি প্রবেশদ্বার",size:"Grand Entrance Gate",type:"Entrance",img:"global_city_entrance.png"},
+  {n:31,name:"Medical College Aerial View",bn:"মেডিকেল কলেজ এরিয়াল ভিউ",size:"Campus Aerial",type:"Aerial",img:"global_medical_college_aerial.png"},
+  {n:32,name:"River View Tower Night",bn:"রিভার ভিউ টাওয়ার নাইট",size:"Night Riverside View",type:"Night View",img:"river_view_tower_night.png"},
+  {n:33,name:"Global Gym Interior",bn:"গ্লোবাল জিম ইন্টেরিয়র",size:"Interior View",type:"Interior",img:"global_gym_interior.png"},
+  {n:34,name:"Satellite Tower Aerial",bn:"স্যাটেলাইট টাওয়ার এরিয়াল",size:"Aerial Skyline View",type:"Aerial",img:"global_satellite_tower_aerial.png"},
+  {n:35,name:"Dream Square 2",bn:"ড্রিম স্কয়ার ২",size:"১০ কাঠা • Mixed-use",type:"Mixed-use",img:"dream_square_2.png"},
+  {n:36,name:"Projukti Global Corporate",bn:"প্রযুক্তি গ্লোবাল কর্পোরেট",size:"Mixed-use Corporate Complex",type:"Corporate",img:"global_corporate.png"}
+];
+
+function toBn(num){
+  const map = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  return String(num).split('').map(c => map[c] !== undefined ? map[c] : c).join('');
+}
+
+const grid = document.getElementById('projectsGrid');
+grid.innerHTML = PROJECTS.map(p => `
+  <article class="project-card">
+    <div class="project-image">
+      <span class="project-num">${toBn(p.n)}</span>
+      <img src="assets/projects/${p.img}" alt="${p.name}" loading="lazy" />
+    </div>
+    <div class="project-body">
+      <div class="project-type">${p.type}</div>
+      <h3 class="project-name">${p.bn}</h3>
+      <div class="project-size">${p.size}</div>
+      <a href="https://wa.me/8801708029997?text=${encodeURIComponent('আমি ' + p.bn + ' প্রজেক্টের বিস্তারিত ও বুকিং সম্পর্কে জানতে চাই।')}" class="project-btn">বিস্তারিত ও বুকিং →</a>
+    </div>
+  </article>
+`).join('');
+
+document.querySelectorAll('#navLinks a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+});
+</script>
+
+</body>
+</html>
